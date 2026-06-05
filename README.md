@@ -17,7 +17,7 @@ UC网盘: https://drive.uc.cn/s/28c2801f62fa4?public=1
 
 ## ✨🏗️ 技术架构
 
-Python＋YOLO+单片机
+Python＋YOLO+单片机(Arduino Leonardo R3)
 
 ## ✨ 新增功能
 
